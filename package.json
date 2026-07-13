@@ -1,0 +1,32 @@
+{
+  "name": "deskew",
+  "version": "1.0.0",
+  "description": "Skew detection and correction in images containing text, ported to pure JavaScript / Node.js",
+  "main": "deskew.js",
+  "types": "index.d.ts",
+  "bin": {
+    "deskew": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test_deskew.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FlueschPluesch/Deskew.git"
+  },
+  "keywords": [
+    "deskew",
+    "skew",
+    "image",
+    "ocr",
+    "rotation",
+    "hough",
+    "canny",
+    "text"
+  ],
+  "author": "Stéphane Brunner (Ported to Node.js by Antigravity)",
+  "license": "MIT",
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  }
+}

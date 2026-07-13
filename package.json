@@ -1,5 +1,5 @@
 {
-  "name": "deskew",
+  "name": "@flueschpluesch/deskew",
   "version": "1.0.0",
   "description": "Skew detection and correction in images containing text, ported to pure JavaScript / Node.js",
   "main": "deskew.js",
@@ -7,6 +7,11 @@
   "bin": {
     "deskew": "./cli.js"
   },
+  "files": [
+    "deskew.js",
+    "cli.js",
+    "index.d.ts"
+  ],
   "scripts": {
     "test": "node test_deskew.js"
   },

@@ -18,7 +18,7 @@ This implementation has **zero external native/binary dependencies**, meaning it
 ## Installation
 
 ```bash
-npm install deskew
+npm install @flueschpluesch/deskew
 ```
 
 ---
@@ -27,12 +27,12 @@ npm install deskew
 
 ### Get the skew angle of an image:
 ```bash
-npx deskew input.png
+npx @flueschpluesch/deskew input.png
 ```
 
 ### Correct (rotate) and save an image:
 ```bash
-npx deskew --output output.png input.png
+npx @flueschpluesch/deskew --output output.png input.png
 ```
 
 ### Options:
@@ -51,7 +51,7 @@ The library can be used with any package that provides raw pixel data. Here is a
 ```javascript
 const fs = require('fs');
 const { PNG } = require('pngjs');
-const { determineSkew, rotate } = require('deskew');
+const { determineSkew, rotate } = require('@flueschpluesch/deskew');
 
 // 1. Load an image
 fs.createReadStream('input.png')
